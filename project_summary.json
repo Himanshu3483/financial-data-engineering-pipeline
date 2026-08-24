@@ -1,0 +1,12 @@
+{
+  "project": "Financial Data Engineering Pipeline & Analytics",
+  "raw_records": 30150,
+  "stack": [
+    "Python",
+    "Pandas",
+    "PostgreSQL",
+    "SQL",
+    "Power BI",
+    "Git/GitHub"
+  ]
+}

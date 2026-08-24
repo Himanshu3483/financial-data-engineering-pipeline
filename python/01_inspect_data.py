@@ -1,0 +1,11 @@
+import pandas as pd
+df=pd.read_csv("data/raw/financial_transactions_raw.csv")
+print("Shape:",df.shape)
+print("\nColumns:",df.columns.tolist())
+print("\nData Types:\n",df.dtypes)
+print("\nMissing Values:\n",df.isna().sum())
+print("\nDuplicate Rows:",df.duplicated().sum())
+print("\nInvalid Units (<=0):",(pd.to_numeric(df["Units"],errors="coerce")<=0).sum())
+print("\nStatus:\n",df["Status"].value_counts())
+print("\nTransaction Type:\n",df["Transaction_Type"].value_counts())
+print("\nFirst 5 Rows:\n",df.head())
